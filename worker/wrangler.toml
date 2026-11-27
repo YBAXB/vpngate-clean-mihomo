@@ -7,3 +7,4 @@ compatibility_date = "2026-07-08"
 # [[routes]]
 # pattern = "sub.example.com"
 # custom_domain = true
+# Workers Builds: trigger initial build
