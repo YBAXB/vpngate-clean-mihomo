@@ -8,3 +8,4 @@ compatibility_date = "2026-07-08"
 # pattern = "sub.example.com"
 # custom_domain = true
 # Workers Builds: trigger initial build
+# retry 2 after GitHub details error cleared
